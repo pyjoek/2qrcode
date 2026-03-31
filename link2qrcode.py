@@ -9,7 +9,7 @@ qr = qrcode.QRCode(
 )
 
 # Data to encode
-data = "https://google.com"
+data = "https://drive.google.com/file/d/1-Hn5iXfIsALoijF8RfgzQnQvdy86HeNo/view?usp=sharing"
 
 # Add data to the QRCode instance
 qr.add_data(data)
